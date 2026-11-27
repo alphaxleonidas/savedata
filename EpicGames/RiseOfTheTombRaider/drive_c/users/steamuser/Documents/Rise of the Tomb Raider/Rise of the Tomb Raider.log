@@ -1,0 +1,520 @@
+23:02:55:082 (00000344) > [Startup] Rise of the Tomb Raider
+23:02:55:082 (00000344) > [Startup] ==============
+23:02:55:082 (00000344) > [Startup] 
+23:02:55:082 (00000344) > [Startup] Build: v1.0 build 1027.0_64
+23:02:55:082 (00000344) > [Startup] Windows 10.0 (build 19045)
+23:02:55:082 (00000344) > [Startup] Game directory: C:\users\steamuser\Documents\Rise of the Tomb Raider\
+23:02:55:082 (00000344) > [Startup] 
+23:02:55:082 (00000344) > [Startup] Memory statistics:
+23:02:55:082 (00000344) > [Startup]   Total RAM = 31.0 GB (31695 MB)
+23:02:55:082 (00000344) > [Startup]   Avail RAM = 23.5 GB (24052 MB)
+23:02:55:082 (00000344) > [Startup]   Total virtual memory = 131072.0 GB (134217727 MB)
+23:02:55:082 (00000344) > [Startup]   Avail virtual memory = 131071.9 GB (134217651 MB)
+23:02:55:082 (00000344) > [Startup] 
+23:02:55:082 (00000344) > [NxApp] PreInit
+23:02:55:082 (00000344) > [Epic] Initializing Epic SDK.
+23:02:55:121 (00000344) > [Epic] Initialized. Setting Logging Callback ...
+23:02:55:121 (00000344) > [Epic] Logging Callback Set
+23:02:55:121 (00000344) > [Epic] Creating platform.
+23:02:55:122 (00000344) > [Epic] LogEOSOverlay: Overlay will not load, because the binary's path is not configured
+23:02:55:126 (00000344) > [Epic] LogEOSAntiCheat: [AntiCheatClient] Anti-cheat client not available. Verify that the game was started with the correct launcher if you intend to use it.
+23:02:55:126 (00000344) > [Epic] Platform created.
+23:02:55:126 (00000344) > [SwapChain] Initializing...
+23:02:55:126 (00000344) > [DXGI] Initializing...
+23:02:55:305 (00000344) > [DXGI] Created DXGIFactory1
+23:02:55:305 (00000344) > [DXGI] Successfully initialized.
+23:02:55:305 (00000344) > [Render] Enumerating adapters:
+23:02:55:305 (00000344) > [Render] 	Adapter 0:
+23:02:55:305 (00000344) > [Monitor] 		Description             : NVIDIA GeForce RTX 4070 SUPER
+23:02:55:305 (00000344) > [Monitor] 		Vendor                  : nVidia (10de)
+23:02:55:305 (00000344) > [Monitor] 		Device                  : 2783
+23:02:55:305 (00000344) > [Monitor] 		Sub system              : 0
+23:02:55:305 (00000344) > [Monitor] 		Revision                : 0
+23:02:55:305 (00000344) > [Monitor] 		Dedicated Video Memory  : 12282 MB
+23:02:55:305 (00000344) > [Monitor] 		Dedicated System Memory : 0000 MB
+23:02:55:305 (00000344) > [Monitor] 		Shared System Memory    : 23771 MB
+23:02:55:305 (00000344) > [Monitor] 
+23:02:55:305 (00000344) > [Render] Loading NVAPI...
+23:02:55:310 (00000344) > [Render] NVidia 3D Vision NvAPI_Stereo_IsEnabled error.
+23:02:55:310 (00000344) > [Render] Done loading NVAPI
+23:02:55:310 (00000344) > [Render] Enumerating monitors:
+23:02:55:310 (00000344) > [Render] 	Monitor 0: handle = 0000000000000001, aspect = 1.78
+23:02:55:310 (00000344) > [Render] 
+23:02:55:412 (00000344) > [Render] NVidia 3D Vision NvAPI_Stereo_SetDriverMode error.
+23:02:55:412 (00000344) > [Render] NVidia 3D Vision is not enabled.
+23:02:55:412 (00000344) > [Render] Enumerating Display Modes:
+23:02:55:412 (00000344) > [Render] Querying NVAPI for Surround modes
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:412 (00000344) > [Render] NvAPI_Mosaic_GetDisplayViewportsByResolution() failed
+23:02:55:556 (00000344) > [NxDLSS] DLSS support test, code = 0x00000001, info: NVSDK_NGX_Result_Success
+23:02:55:601 (00000344) > [Render] 	Monitor '1 (NVIDIA GeForce RTX 4070 SUPER(1))' (0000000000000001):
+23:02:55:601 (00000344) > [Render] 		- Mode  0 :  800 x  600 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  1 :  960 x  600 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  2 : 1024 x  768 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  3 : 1152 x  720 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  4 : 1152 x  864 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  5 : 1280 x  720 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  6 : 1280 x  800 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  7 : 1280 x  960 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  8 : 1280 x 1024 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode  9 : 1368 x  768 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode 10 : 1400 x 1050 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode 11 : 1440 x  900 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode 12 : 1440 x  960 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:601 (00000344) > [Render] 		- Mode 13 : 1440 x 1080 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 14 : 1600 x  900 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 15 : 1600 x 1200 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 16 : 1680 x 1050 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 17 : 1920 x  800 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 18 : 1920 x 1080 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 19 : 1920 x 1200 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 20 : 1920 x 1280 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 21 : 1920 x 1440 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 22 : 2048 x 1152 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 23 : 2560 x 1080 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 24 : 2560 x 1440 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 25 :  800 x  600 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 26 :  960 x  600 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 27 : 1024 x  768 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 28 : 1152 x  720 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 29 : 1152 x  864 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 30 : 1280 x  720 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 31 : 1280 x  800 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 32 : 1280 x  960 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 33 : 1280 x 1024 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 34 : 1368 x  768 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 35 : 1400 x 1050 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 36 : 1440 x  900 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 37 : 1440 x  960 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 38 : 1440 x 1080 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 39 : 1600 x  900 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 40 : 1600 x 1200 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 41 : 1680 x 1050 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 42 : 1920 x  800 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 43 : 1920 x 1080 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 44 : 1920 x 1200 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 45 : 1920 x 1280 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 46 : 1920 x 1440 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 47 : 2048 x 1152 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 48 : 2560 x 1080 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 		- Mode 49 : 2560 x 1440 @  60 Hz, stereo = 0, hdr = 0
+23:02:55:602 (00000344) > [Render] 
+23:02:55:602 (00000344) > [SwapChain] Successfully initialized.
+23:02:55:602 (00000344) > [NxApp] PreInit successful.
+23:02:55:602 (00000344) > [Main] Current directory: S:\EpicGames\RiseoftheTombRaider
+23:02:55:602 (00000344) > [Main] Working directory: S:\EpicGames\RiseoftheTombRaider
+23:02:55:607 (00000344) > [MultiCore] CPU count: logical = 12
+23:02:55:723 (00000344) > [Main] Epic Language: '(null)'
+23:02:55:724 (00000344) > [Main] Settings: Text Language: 'en-us' | VO Language: 'en-us' | Steam Game Language 'en-us'
+23:02:55:724 (00000344) > [Main] Using: Text Language: 'en-us' | VO Language: 'en-us'
+23:02:56:526 (00000344) > [Validate Settings] Desktop settings (Resolution: 2560 x 1440, Multi-monitor: off, Bezel correction: off)
+23:02:58:558 (00000344) > [Validate Settings] Desktop settings (Resolution: 2560 x 1440, Multi-monitor: off, Bezel correction: off)
+23:02:58:560 (00000344) > [D3D] Initializing...
+23:02:58:560 (00000344) > [D3D] Loaded d3d11.dll
+23:02:58:560 (00000344) > [D3D] Obtained D3D11CreateDevice address
+23:02:58:560 (00000344) > [D3D] Successfully initialized
+23:02:58:681 (00000344) > [D3D] Max supported feature level: 11.0
+23:02:58:681 (00000664) > [D3D] Creating D3D Device...
+23:02:58:681 (00000664) > [SwapChain] Creating D3D on adapter '1 (NVIDIA GeForce RTX 4070 SUPER(1))'.
+23:02:58:773 (00000664) > [SwapChain] Created D3D device with feature level 11.0.
+23:02:58:957 (00000664) > [D3D] Successfully created.
+23:02:58:957 (00000344) > [NxApp] Querying GPU Driver Info...
+23:02:58:957 (00000344) > [NxApp] Enumerating available display adapters:
+23:02:58:957 (00000344) > [NxApp] 		NVIDIA GeForce RTX 4070 SUPER (active)
+23:02:58:958 (00000344) > [NxApp] Successfully found GPU Driver Info
+23:02:58:958 (00000344) > [NxApp] Driver Desc: NVIDIA GeForce RTX 4070 SUPER
+23:02:58:958 (00000344) > [NxApp] Driver Version: 35.0.99.9999
+23:02:58:958 (00000344) > [Settings] DirectX Version: 11
+23:02:58:958 (00000344) > [Settings] Window mode:
+23:02:58:958 (00000344) > [Settings] 	Fullscreen: 1
+23:02:58:958 (00000344) > [Settings] 	Excl.Fullscreen: 0
+23:02:58:958 (00000344) > [Settings] 	Monitor: 0
+23:02:58:958 (00000344) > [Settings] 		Monitor Rect: x: 0 y: 0 w: 2560 h: 1440
+23:02:58:958 (00000344) > [Settings] 		Workspace Rect: x: 0 y: 29 w: 2560 h: 1411
+23:02:58:958 (00000344) > [Settings] 		Aspect Ratio: 1.776903 (Pixel Aspect Ratio: 1.000492)
+23:02:58:958 (00000344) > [Settings] Fullscreen display mode:
+23:02:58:958 (00000344) > [Settings] 	Display mode: 2560x1440@60
+23:02:58:958 (00000344) > [Settings] 		VSync: 1, TripleBuffer: 0
+23:02:58:958 (00000344) > [Settings] 		MultiMonitor: 0
+23:02:58:958 (00000344) > [Settings] 		BezelCorrected: 0
+23:02:58:958 (00000344) > [Settings] 		Stereoscopic3D: 0
+23:02:58:958 (00000344) > [Settings] Window settings:
+23:02:58:958 (00000344) > [Settings] 	Window rect: x: 320 y: 180 w: 1920 h: 1080
+23:02:58:958 (00000344) > [Settings] 	User window: w: 1920 h: 1080
+23:02:58:958 (00000344) > [Settings] 	Window maximized: 0
+23:02:58:958 (00000344) > [Settings] Graphics Options:
+23:02:58:958 (00000344) > [Settings] 	TextureQuality: 3, TextureFiltering: 4, ShadowQuality: 3
+23:02:58:958 (00000344) > [Settings] 	AO: 2, DOF: 2, FXAA: 1, SMAA: 0, SSAA: 0, Bloom: 1
+23:02:58:958 (00000344) > [Settings] 	MotionBlur: 1 VignetteBlur: 1 Tessellation: 1
+23:02:58:958 (00000344) > [Settings] 	LensFlares: 1 ScreenFX: 1 SSR: 1 HairQuality: 2
+23:02:58:958 (00000344) > [Settings] 	Specular Reflection Quality: 2
+23:02:58:958 (00000344) > [Settings] 	FoliageQuality: 2
+23:02:58:958 (00000344) > [Settings] 	FOVCorrection :1.000000
+23:02:58:958 (00000344) > [Settings] 	LevelOfDetail: 3
+23:02:58:958 (00000344) > [Settings] 	StereoSeparation: 0.022000
+23:02:58:958 (00000344) > [Settings] 	StereoPopOut: 5.000000
+23:02:58:958 (00000344) > [Settings] 	StereoNearSeparationMultiplier :0.350000
+23:02:58:958 (00000344) > [NxApp] Creating window...
+23:02:58:961 (00000732) > [GameWindow] UpdateState bVisible true
+23:02:58:973 (00000732) > [Input] Keyboard language: "English (United States)" (id: 1033)
+23:02:58:974 (00000732) > [Input] Mouse               "Wine HID device"   id 1 buttons 5 sampleRate 0 horizontalWheel no
+23:02:58:974 (00000732) > [Input] Keyboard            "Wine HID device"   type 0 subType 0 mode 1 function 12 indicators 3 total 101
+23:02:58:988 (00000344) > [NxApp] Window created.
+23:02:58:988 (00000344) > [NxApp] Initializing swapchain...
+23:02:58:988 (00000664) > [SwapChain] Creating...
+23:02:58:988 (00000664) > [Render] NVidia 3D Vision NvAPI_Stereo_SetDriverMode error.
+23:02:58:988 (00000664) > [Render] NVidia 3D Vision is not enabled.
+23:02:58:988 (00000664) > [VR] VR Released.
+23:02:58:989 (00000664) > [DXGI] Created swapchain.
+23:02:58:989 (00000664) > [SwapChain] Gamma correction is enabled.
+23:02:58:989 (00000664) > [SwapChain] Successfully created.
+23:02:58:990 (00000344) > [NxApp] Swapchain initialized
+23:02:58:990 (00000344) > [NxApp] Initializing renderer...
+23:02:58:993 (00000344) > [NxApp] Renderer initialized
+23:02:58:993 (00000344) > [Main] Starting Tomb Raider v1.0 build 1027.0_64
+23:02:59:126 (00000344) > [D3D] [Render] PCDX11DeviceManager constructor start
+23:02:59:127 (00000344) > [D3D] D3D Adapter Information:
+23:02:59:127 (00000344) > [D3D] Adapter Description: NVIDIA GeForce RTX 4070 SUPER
+23:02:59:127 (00000344) > [D3D] VendorID: 10de
+23:02:59:127 (00000344) > [D3D] DeviceID: 2783
+23:02:59:127 (00000344) > [D3D] Revision: 0
+23:02:59:127 (00000344) > [D3D] NVidia hardware detected. Attemping to load NVAPI...
+23:02:59:127 (00000344) > [D3D] NVAPI loaded succesfully.
+23:02:59:127 (00000344) > [D3D] NVAPI Depth Bounds Test supported.
+23:02:59:155 (00000344) > [VXGI] This hardware does not support VXGI. Only supported on Maxwell 2 or higher.
+23:02:59:169 (00000344) > [HBAO+] HBAO+ Context creation succeeded
+23:02:59:218 (00000344) > [D3D] [Render] PCDX11DeviceManager constructor end
+23:02:59:218 (00000344) > [D3D] D3D Adapter Information:
+23:02:59:218 (00000344) > [D3D] Adapter Description: NVIDIA GeForce RTX 4070 SUPER
+23:02:59:218 (00000344) > [D3D] VendorID: 10de
+23:02:59:218 (00000344) > [D3D] DeviceID: 2783
+23:02:59:218 (00000344) > [D3D] Revision: 0
+23:02:59:218 (00000344) > [D3D] NVidia hardware detected. Attemping to load NVAPI...
+23:02:59:218 (00000344) > [D3D] NVAPI loaded succesfully.
+23:02:59:218 (00000344) > [D3D] NVAPI Depth Bounds Test supported.
+23:02:59:219 (00000344) > [VXGI] This hardware does not support VXGI. Only supported on Maxwell 2 or higher.
+23:02:59:220 (00000344) > [HBAO+] HBAO+ Context creation succeeded
+23:02:59:240 (00000344) > [D3D] PCDX11SwapChain::Resize(2560, 1440, False)
+23:02:59:240 (00000344) > [D3D] PCDX11SwapChain::Resize no change
+23:02:59:371 (00000344) > [Sound] Initalizing audio...
+23:02:59:478 (00000344) > [Sound] Audio device found. FMOD reports 3 driver(s).
+23:02:59:478 (00000344) > [Sound] Audio Driver Name: Speakers (PipeWire Output)
+23:02:59:478 (00000344) > [Sound] Speaker Mode: 2
+23:03:00:638 (00000344) > [Input] Assigned gamepad -1 to player 0
+23:03:01:243 (00000344) > [Epic] LogEOS: Large tick time detected 6.1164
+23:03:01:243 (00000344) > [Epic] LogEOS: Updating Platform SDK Config, Time: 6.116422
+23:03:01:626 (00000344) > [Epic] LogEOSP2P: Using Port Range 7777-7876 for P2P traffic
+23:03:01:626 (00000344) > [Epic] LogEOSP2P: UpdateConfiguration RtcCertificateMaxLifetimeMilliseconds not specified, using default value 10800000
+23:03:01:626 (00000344) > [Epic] LogEOSP2P: Using Port Range 7777-7876 for P2P traffic
+23:03:01:626 (00000344) > [Epic] LogEOSP2P: UpdateConfiguration RtcCertificateMaxLifetimeMilliseconds not specified, using default value 10800000
+23:03:01:629 (00000344) > [Epic] LogEOSAuth: No valid auth for userid = f07...d57
+23:03:01:629 (00000344) > [Epic] LogEOSAuth: No valid auth for userid = f07...d57
+23:03:01:629 (00000344) > [Epic] LogEOSAuth: No valid auth for userid = f07...d57
+23:03:01:629 (00000344) > [Epic] LogEOSAuth: No valid auth for userid = f07...d57
+23:03:02:408 (00000344) > [Epic] LogEOS: SDK Config Platform Update Request Successful, Time: 7.263318
+23:03:02:409 (00000344) > [Epic] LogEOSAnalytics: Start Session (User: ...)
+23:03:02:409 (00000344) > [Epic] LogEOSAnalytics: Record Event: SDKOverlayComponent.Init <Redacted>
+23:03:02:409 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:02:409 (00000344) > [Epic] WARNING: LogEOSAnalytics: EOS SDK Analytics disabled for route [1].
+23:03:02:410 (00000344) > [Epic] LogEOSP2P: Using Port Range 7777-7876 for P2P traffic
+23:03:02:410 (00000344) > [Epic] LogEOSP2P: UpdateConfiguration RtcCertificateMaxLifetimeMilliseconds not specified, using default value 10800000
+23:03:02:410 (00000344) > [Epic] LogEOS: Updating Product SDK Config, Time: 7.281325
+23:03:02:887 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:02:903 (00000344) > [Epic] LogEOSConnect: ConnectClientAuthTask Success
+23:03:02:923 (00000344) > [Epic] LogEOSAnalytics: Start Session (User: ...)
+23:03:03:386 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:03:401 (00000344) > [Epic] LogEOS: SDK Config Product Update Request Successful, Time: 8.259833
+23:03:03:403 (00000344) > [Epic] WARNING: LogEOSEcom: Purchase flow is disabled due to overlay setup failure (EOS_NotConfigured).
+23:03:03:403 (00000344) > [Epic] WARNING: LogEOSUI: Social overlay is disabled due to overlay setup failure (EOS_UnexpectedError).
+23:03:03:403 (00000344) > [Epic] LogEOSP2P: Using Port Range 7777-7876 for P2P traffic
+23:03:03:403 (00000344) > [Epic] LogEOSP2P: UpdateConfiguration RtcCertificateMaxLifetimeMilliseconds not specified, using default value 10800000
+23:03:03:403 (00000344) > [Epic] LogEOS: SDK Config Data - Watermark: 278002370
+23:03:03:403 (00000344) > [Epic] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8.259833, Update Interval: 319.135101
+23:03:03:872 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-P-PorbouI0yfieWvIzhrGA]
+23:03:03:872 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:03:892 (00000344) > [Epic] LogEOSAuth: UserAuth Success
+23:03:03:904 (00000344) > [Epic] LogEOSAuth: login failed: 1014
+23:03:03:923 (00000344) > [Epic] LogEOSAuth: Continuing login through acccount portal at https://epicgames.com/id/login?continuation=15f564652a5f42ff84e433de62fe2688&prompt=skip_merge%20skip_upgrade
+23:03:03:923 (00000344) > [Epic] LogEOSAuth: Launching platform browser for account portal
+23:03:04:219 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:04:420 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-XWnXQYmCDky-FgHIeNOeCQ]
+23:03:04:420 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:04:420 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:07:401 (00000344) > [Menu] UiMenuStateSquareEnixMembers::OnEnter: bFromStartupFlow=1, HasSEMBeenHandled=0, bIsOnline=1
+23:03:10:121 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:12:645 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-6Lfqq5DetkSe3RwEAb99SA]
+23:03:12:645 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:12:645 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:18:860 (00000344) > [Epic] LogEOS: Large tick time detected 5.7091
+23:03:18:860 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:19:314 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-lf870-qLnUOZ_5OTFGjdpQ]
+23:03:19:314 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:19:314 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:24:315 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:24:766 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-ccMWTcABsE2LJAs9Fsu2Lg]
+23:03:24:766 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:24:766 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:29:780 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:30:230 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-Tw_wzoaNTUO8gGC0QjmHCA]
+23:03:30:230 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:30:230 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:35:247 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:35:679 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-6SfRedHuNEe1aFsfeR7oDA]
+23:03:35:679 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:35:679 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:40:696 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:41:129 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-xkEihC_JRkKZh4yTcDtCoA]
+23:03:41:129 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:41:129 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:44:046 (00000344) > [Epic] ERROR: LogEOSAchievements: Invalid parameter EOS_Achievements_CopyPlayerAchievementByAchievementIdOptions.LocalUserId reason: is not a valid account id or not authenticated
+23:03:44:046 (00000344) > [Epic] [EOS SDK] Achievements - Unlock Achievements Error: EOS_InvalidUser
+23:03:46:133 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:46:583 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-g-bRERIFyUeSTEdyaJQxpg]
+23:03:46:583 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:46:583 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:03:51:384 (00000344) > [Epic] Stats - Ingest Stats Error: EOS_InvalidUser
+23:03:51:384 (00000344) > [Epic] Stats - Ingest Stats Error: EOS_InvalidUser
+23:03:51:384 (00000344) > [Epic] Stats - Ingest Stats Error: EOS_InvalidUser
+23:03:51:384 (00000344) > [Epic] Stats - Ingest Stats Error: EOS_InvalidUser
+23:03:58:327 (00000344) > [Epic] LogEOS: Large tick time detected 6.8186
+23:03:58:327 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:03:58:787 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-L3DlKuC_QUqUy8rEMYpRiQ]
+23:03:58:787 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:03:58:787 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:04:02:406 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:04:02:406 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:04:02:893 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:04:07:383 (00000344) > [Epic] LogEOS: Large tick time detected 4.3061
+23:04:07:383 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:04:07:383 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:04:07:813 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-pyt_s72wRUaTAwPuKLCqbg]
+23:04:07:813 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:04:07:813 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:04:12:341 (00000344) > [Epic] LogEOS: Large tick time detected 3.7059
+23:04:12:824 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:04:13:257 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-y_n5lFaBw06rIDFdfhYcLw]
+23:04:13:257 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:04:13:257 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:04:18:267 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:04:18:701 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-tjGFvVC3tUmkE-eEBT-_GA]
+23:04:18:701 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:04:18:701 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:04:23:707 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:04:24:174 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-7bljKB4uZ0eHmuT8puGIyQ]
+23:04:24:174 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:04:24:174 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:04:29:181 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:04:51:174 (00000344) > [Epic] LogEOS: Large tick time detected 21.6250
+23:04:51:174 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:04:51:174 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-3Qy5T9DZDEiPs0T84l8f6w]
+23:04:51:174 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:04:51:174 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:04:51:252 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:07:06:353 (00000344) > [Epic] LogEOS: Large tick time detected 133.3426
+23:07:06:353 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:07:06:689 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:07:06:788 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-G1hrs90d2EuD_h48RGJa9A]
+23:07:06:788 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:07:06:788 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:07:11:800 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:07:12:250 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-JG4vrk87PU6wKA1-lTHrtA]
+23:07:12:250 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:07:12:250 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:07:17:251 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:07:17:700 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-4rPcu2tdHkedawqwsIDWHw]
+23:07:17:700 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:07:17:700 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:07:22:717 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:07:23:167 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-zGP31NjDeEq8WAuyyJPVIA]
+23:07:23:167 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:07:23:167 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:07:28:168 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:07:28:639 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-oc4GGLcdRE6ARISvGv4HgQ]
+23:07:28:639 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:07:28:639 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:07:41:938 (00000344) > [Epic] LogEOS: Large tick time detected 12.9152
+23:07:41:938 (00000344) > [Epic] LogEOSAuth: Next token grant poll
+23:07:42:391 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.oauth.scope_consent_required], NumericErrorCode=[58005], ErrorMessage=[The user has not consented to required scopes.], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-3PAad_RhykiC_eqEUVSkMg]
+23:07:42:391 (00000344) > [Epic] LogEOSAuth: Polling for token grant
+23:07:42:391 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:28:296 (00000344) > [Epic] LogEOS: Large tick time detected 44.4484
+23:08:28:296 (00000344) > [Epic] LogEOSAuth: Token grant poll timeout
+23:08:28:296 (00000344) > [Epic] LogEOSAuth: FPollTokenGrantRequestTask Complete Failure
+23:08:28:301 (00000344) > [Epic] LogEOSAuth: login failed: 1021
+23:08:28:301 (00000344) > [Epic] LogEOS: Updating Product SDK Config, Time: 333.157990
+23:08:28:571 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-FO4UpWe2XkOCCKcOeURKlw]
+23:08:28:571 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:28:587 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:28:604 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:28:721 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:28:737 (00000344) > [Epic] LogEOS: SDK Config Product Update Request Completed - No Change
+23:08:28:737 (00000344) > [Epic] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 333.577972, Update Interval: 317.417511
+23:08:29:754 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-y9uR3-fNTUmTiVD_oPBMEQ]
+23:08:29:754 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:29:771 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:29:787 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:30:771 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-bLXh_MCHyUGn_ctrMwvJgw]
+23:08:30:771 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:30:787 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:30:804 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:32:304 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-pBzyQjtMSU2qSZbt3GmlJA]
+23:08:32:304 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:32:320 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:32:337 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:32:821 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-TkBvgWI-zEO1gVmSHNs0mQ]
+23:08:32:821 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:32:837 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:32:854 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:33:804 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-VW_p1501lkSRu_CZ9XVurA]
+23:08:33:804 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:33:821 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:33:837 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:34:833 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-kP1VAXGtOkCSD3OEuhOZUw]
+23:08:34:833 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:34:850 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:34:867 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:35:833 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-HamKOP3c-UaPO2KQ43deYA]
+23:08:35:833 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:35:850 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:35:867 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:08:43:945 (00000344) > [Epic] LogEOS: Large tick time detected 7.8111
+23:08:44:398 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-zA2lXKZsSE-0Un7hFOo5yA]
+23:08:44:398 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:08:44:415 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:08:44:432 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:11:24:847 (00000344) > [Epic] LogEOS: Large tick time detected 143.3602
+23:11:24:847 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:11:24:847 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:11:25:117 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:11:25:283 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-euYJHk9FW0qgibdNny3NZA]
+23:11:25:283 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:11:25:300 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:11:25:317 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:13:02:025 (00000344) > [Epic] LogEOS: Large tick time detected 77.4841
+23:13:02:025 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:13:02:462 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-zpisTF0Z8E6-x_PqdeLIFA]
+23:13:02:462 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:13:02:479 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:13:02:496 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:13:41:431 (00000344) > [Epic] LogEOS: Large tick time detected 37.6417
+23:13:41:850 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:14:09:835 (00000344) > [Epic] LogEOS: Large tick time detected 26.7309
+23:14:09:835 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:14:10:238 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-LgkNh6TTXUGyr8IsdvICWw]
+23:14:10:238 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:14:10:254 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:14:10:271 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:14:12:138 (00000344) > [Epic] LogEOS: Updating Product SDK Config, Time: 676.981018
+23:14:12:588 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:14:12:604 (00000344) > [Epic] LogEOS: SDK Config Product Update Request Completed - No Change
+23:14:12:604 (00000344) > [Epic] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 677.430603, Update Interval: 324.309814
+23:20:31:817 (00000344) > [Epic] LogEOS: Large tick time detected 370.3835
+23:20:31:817 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:20:31:817 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:20:32:152 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:20:32:268 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-ehMdXd-_c0CTWquQFUg17g]
+23:20:32:268 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:20:32:285 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:20:32:301 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:20:55:214 (00000344) > [Epic] LogEOS: Large tick time detected 19.8226
+23:20:55:214 (00000344) > [Epic] LogEOS: Updating Product SDK Config, Time: 1080.031982
+23:20:55:631 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:20:55:647 (00000344) > [Epic] LogEOS: SDK Config Product Update Request Completed - No Change
+23:20:55:647 (00000344) > [Epic] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1080.448853, Update Interval: 320.667755
+23:22:26:849 (00000344) > [Epic] LogEOS: Large tick time detected 87.7935
+23:22:26:849 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:22:26:849 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:22:27:281 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-KG84fGGoek-0_oiqLdW8HQ]
+23:22:27:281 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:22:27:298 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:22:27:314 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:22:40:551 (00000344) > [Epic] LogEOS: Large tick time detected 12.1152
+23:22:40:990 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:23:49:842 (00000344) > [Epic] LogEOS: Large tick time detected 62.9748
+23:23:49:842 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:23:50:252 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-dkqO5cEyl0Orb2oQZ1ovqQ]
+23:23:50:252 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:23:50:269 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:23:50:285 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:26:16:737 (00000344) > [Epic] LogEOS: Large tick time detected 141.9509
+23:26:16:738 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:26:16:998 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:26:17:315 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-jjnFdhpI30W7q3xnm7rlow]
+23:26:17:315 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:26:17:331 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:26:17:348 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:26:25:521 (00000344) > [Epic] LogEOS: Updating Product SDK Config, Time: 1410.322266
+23:26:44:544 (00000344) > [Epic] LogEOS: Large tick time detected 18.9220
+23:26:44:544 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:26:44:549 (00000344) > [Epic] LogEOS: SDK Config Product Update Request Completed - No Change
+23:26:44:549 (00000344) > [Epic] LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 1429.344604, Update Interval: 329.739075
+23:27:54:670 (00000344) > [Epic] LogEOS: Large tick time detected 51.0563
+23:27:54:670 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:27:54:670 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:27:55:097 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-Ke-nmxymP0ChDpQQZr2B8A]
+23:27:55:097 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:27:55:113 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:27:55:130 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:28:30:532 (00000344) > [Epic] LogEOS: Large tick time detected 23.0263
+23:28:30:958 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:28:38:758 (00000344) > [Epic] LogEOS: Large tick time detected 6.3087
+23:28:55:117 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
+23:28:55:117 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-LZEyNBosCkCwsxl1oLQTcg]
+23:28:55:117 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:28:55:133 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:28:55:150 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:29:53:249 (00000344) > [Epic] LogEOS: Large tick time detected 33.3374
+23:29:55:102 (00000344) > [Epic] WARNING: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrant], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GkonnMr8T0uJT2P6QJRYiQ-gm0AEqfw1kWft7edTmiedA-mg0WrgzpBkmQtkc4JCIjvA]
+23:29:55:102 (00000344) > [Epic] LogEOSAnalytics: Record Event: EOSSDK.HTTP.Complete <Redacted>
+23:29:55:119 (00000344) > [Epic] LogEOSAuth: UserAuth Failure
+23:29:55:136 (00000344) > [Epic] LogEOSAuth: login failed: 1040
+23:29:55:136 (00000344) > [Epic] LogEOSAnalytics: Record Event: UsageMetric <Redacted>
